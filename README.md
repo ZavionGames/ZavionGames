@@ -34,9 +34,9 @@ real-world problems.
 | :--- | :--- | :--- |
 | **[CVNova](https://cvnova.xyz)** | Privacy-first resume builder with 50+ professional templates and PDF export. | Web |
 | **[Giraffe Color](https://github.com/ZavionGames/GiraffeColor-Extensions)** | Color picker with selection history, favorites, and multi-color capture. | Chrome |
-| **Calemio** | Writing assistant designed to improve grammar, clarity, and writing style. | Chrome |
+| **Kalemio** | Writing assistant designed to improve grammar, clarity, and writing style. | Chrome |
 | **UptimeX** | System uptime and application usage monitoring software. | Windows |
-| **Remos** | Local-network remote control and screen-sharing solution. | Windows & Android |
+| **Remo&Remos** | Local-network remote control and screen-sharing solution. | Windows & Android |
 | **PCMonitor** | Lightweight PC monitoring system with a centralized web dashboard. | Windows & Web |
 | **[ZAVION](https://zavion.info)** | Personal website, technical guides, experiments, and development insights. | Web |
 
